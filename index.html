@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide de Révision – Architecture et Technologies des Ordinateurs</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f6fb; color: #222; line-height: 1.7; }
+  header { background: linear-gradient(135deg, #1a3a6e, #2e6fa3); color: white; padding: 32px 40px; }
+  header h1 { font-size: 1.8em; }
+  header p { opacity: 0.85; margin-top: 6px; }
+  .badge { display: inline-block; background: #e8f0fe; color: #1a3a6e; border-radius: 20px; padding: 3px 14px; font-size: 0.85em; font-weight: bold; margin: 4px 4px 0 0; }
+  .container { max-width: 960px; margin: 30px auto; padding: 0 20px 60px; }
+  .chapter { background: white; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.07); margin-bottom: 30px; overflow: hidden; }
+  .chapter-header { background: #1a3a6e; color: white; padding: 16px 24px; font-size: 1.1em; font-weight: bold; }
+  .chapter-header.ch2 { background: #1e7a5e; }
+  .chapter-header.exam { background: #8a2e2e; }
+  .section { padding: 18px 24px; border-bottom: 1px solid #eee; }
+  .section:last-child { border-bottom: none; }
+  .section h3 { color: #1a3a6e; font-size: 1em; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .section h3.green { color: #1e7a5e; }
+  .icon { font-size: 1.2em; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 5px; }
+  .highlight { background: #fff8e1; border-left: 4px solid #f5a623; padding: 10px 14px; border-radius: 0 6px 6px 0; margin: 10px 0; font-size: 0.95em; }
+  .formula { background: #eef2ff; border-left: 4px solid #2e6fa3; padding: 10px 14px; border-radius: 0 6px 6px 0; margin: 8px 0; font-family: monospace; font-size: 0.95em; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.92em; }
+  th { background: #1a3a6e; color: white; padding: 8px 12px; text-align: left; }
+  th.green { background: #1e7a5e; }
+  td { padding: 7px 12px; border-bottom: 1px solid #e0e0e0; }
+  tr:nth-child(even) { background: #f9f9f9; }
+  .tip { background: #e8f5e9; border-left: 4px solid #2e7d32; padding: 10px 14px; border-radius: 0 6px 6px 0; margin: 8px 0; font-size: 0.92em; }
+  .warning { background: #fce4ec; border-left: 4px solid #c62828; padding: 10px 14px; border-radius: 0 6px 6px 0; margin: 8px 0; font-size: 0.92em; }
+  .toc { background: white; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.07); margin-bottom: 30px; padding: 20px 24px; }
+  .toc h2 { color: #1a3a6e; margin-bottom: 12px; }
+  .toc a { color: #2e6fa3; text-decoration: none; display: block; padding: 3px 0; }
+  .toc a:hover { text-decoration: underline; }
+  .step { display: inline-block; background: #1a3a6e; color: white; border-radius: 50%; width: 22px; height: 22px; text-align: center; line-height: 22px; font-size: 0.8em; font-weight: bold; margin-right: 6px; }
+  .step.green { background: #1e7a5e; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📚 Guide de Révision – Architecture et Technologies des Ordinateurs</h1>
+  <p>Licence 1 – IRT | Semestre 1 &nbsp;|&nbsp; Révision complète en un coup d'œil</p>
+  <div style="margin-top:10px">
+    <span class="badge">Chapitre 1 : L'ordinateur et ses composants</span>
+    <span class="badge">Chapitre 2 : Représentation des données</span>
+    <span class="badge">Examen terminal inclus</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- TABLE DES MATIÈRES -->
+  <div class="toc">
+    <h2>📋 Plan du guide</h2>
+    <a href="#chap1">🔵 Chapitre 1 : L'ordinateur et ses composants</a>
+    <a href="#chap2">🟢 Chapitre 2 : Représentation des données (Numérations & Codage)</a>
+    <a href="#examen">🔴 Annale d'examen commentée</a>
+    <a href="#reflexes">⚡ Réflexes de dernière minute</a>
+  </div>
+
+  <!-- =================== CHAPITRE 1 =================== -->
+  <div class="chapter" id="chap1">
+    <div class="chapter-header">🔵 CHAPITRE 1 — L'Ordinateur et ses Composants</div>
+
+    <div class="section">
+      <h3><span class="icon">🏛️</span> I. Histoire de l'Informatique – Ce qu'il faut retenir</h3>
+      <table>
+        <tr><th>Génération</th><th>Période</th><th>Technologie clé</th><th>Exemple</th></tr>
+        <tr><td>1ère</td><td>1938–1956</td><td>Tubes à vide</td><td>ENIAC (1945) – 18 000 tubes, 30 tonnes</td></tr>
+        <tr><td>2ème</td><td>1956–1963</td><td>Transistors</td><td>IBM RAMAC (1956), FORTRAN</td></tr>
+        <tr><td>3ème</td><td>1963–1971</td><td>Circuits intégrés</td><td>IBM 360 (1964), PDP-8</td></tr>
+        <tr><td>4ème</td><td>1971–auj.</td><td>Microprocesseurs</td><td>Intel 4004 (1971), IBM PC (1980)</td></tr>
+      </table>
+      <div class="highlight">🔑 <strong>Dates clés :</strong> Ada Lovelace = 1ère programmeuse. Von Neumann = 1948 (SSEM). Loi de Moore = 1965 (doublement des transistors tous les 18 mois).</div>
+    </div>
+
+    <div class="section">
+      <h3><span class="icon">💾</span> II. Définitions essentielles</h3>
+      <ul>
+        <li><strong>Informatique</strong> : INFORmation + autoMATIQUE. Science du traitement automatisé de l'information (P. Dreyfus, 1962).</li>
+        <li><strong>Hardware</strong> : partie matérielle (composants physiques)</li>
+        <li><strong>Software</strong> : logiciels, programmes</li>
+        <li><strong>Bit</strong> : Binary digiT – unité élémentaire, valeur 0 ou 1</li>
+        <li><strong>Octet</strong> : 8 bits = 1 caractère</li>
+        <li><strong>Algorithme</strong> : séquence d'opérations résolvant un problème en temps fini</li>
+      </ul>
+      <div class="formula">
+        1 Ko = 2¹⁰ = 1 024 o &nbsp;|&nbsp; 1 Mo = 2²⁰ o &nbsp;|&nbsp; 1 Go = 2³⁰ o &nbsp;|&nbsp; 1 To = 2⁴⁰ o
+      </div>
+      <div class="tip">⚠️ <strong>Piège :</strong> Les constructeurs de disques durs utilisent 1 Go = 10⁹ octets (décimal), mais les logiciels utilisent 1 Gio = 2³⁰ octets (binaire). D'où les "faux" 29,8 Go affichés pour un disque de 32 Go.</div>
+    </div>
+
+    <div class="section">
+      <h3><span class="icon">🧠</span> III. Architecture de Von Neumann – LE SCHÉMA CENTRAL</h3>
+      <p>L'architecture Von Neumann (1948) comprend <strong>4 composants</strong> :</p>
+      <ul style="margin-top:8px">
+        <li>🔧 <strong>UAL</strong> – Unité Arithmétique et Logique : effectue les calculs</li>
+        <li>🎯 <strong>UC</strong> – Unité de Contrôle : chef d'orchestre, lit et envoie les instructions</li>
+        <li>📦 <strong>Mémoire</strong> : stocke données ET programmes</li>
+        <li>🔌 <strong>Interfaces E/S</strong> : communication avec les périphériques</li>
+      </ul>
+      <div class="highlight">🔑 UAL + UC = <strong>Processeur (CPU)</strong>. Quand les deux sont dans un seul circuit → <strong>microprocesseur</strong>.</div>
+
+      <h3 style="margin-top:16px"><span class="icon">⚙️</span> Caractéristiques du processeur</h3>
+      <ul>
+        <li><strong>Fréquence d'horloge</strong> : en MHz ou GHz</li>
+        <li><strong>Vitesse</strong> : en MIPS (Millions d'Instructions Par Seconde)</li>
+        <li><strong>Taille des données</strong> : 8, 16, 32, 64 bits</li>
+        <li><strong>Registres</strong> : zones de stockage temporaire de l'UAL</li>
+        <li><strong>CISC</strong> vs <strong>RISC</strong> : deux familles d'architecture de jeu d'instructions</li>
+      </ul>
+
+      <h3 style="margin-top:16px"><span class="icon">📝</span> 4 types d'instructions</h3>
+      <ul>
+        <li>Transfert de données (charger/sauver en mémoire)</li>
+        <li>Opérations arithmétiques (+, -, ×, ÷)</li>
+        <li>Opérations logiques (ET, OU, NON, comparaison)</li>
+        <li>Contrôle de séquence (branchement, test)</li>
+      </ul>
+
+      <div class="warning">⚠️ <strong>Limite de Von Neumann :</strong> Le CPU est bien plus rapide que la mémoire → "goulot d'étranglement". Solution → mémoires <strong>caches</strong>.</div>
+    </div>
+
+    <div class="section">
+      <h3><span class="icon">🗄️</span> III. La Mémoire</h3>
+      <table>
+        <tr><th>Type</th><th>Volatil ?</th><th>Description</th></tr>
+        <tr><td><strong>RAM</strong></td><td>✅ Oui</td><td>Mémoire vive de travail (SRAM = rapide/chère, DRAM = lente/moins chère)</td></tr>
+        <tr><td><strong>Cache</strong></td><td>✅ Oui</td><td>Ultra-rapide, entre CPU et RAM (antémémoire)</td></tr>
+        <tr><td><strong>ROM</strong></td><td>❌ Non</td><td>Données gravées définitivement (ex : BIOS)</td></tr>
+        <tr><td><strong>EPROM</strong></td><td>❌ Non</td><td>Effaçable par UV</td></tr>
+        <tr><td><strong>EEPROM</strong></td><td>❌ Non</td><td>Effaçable électriquement</td></tr>
+        <tr><td><strong>Flash</strong></td><td>❌ Non</td><td>Clés USB, SSD, cartes mémoire</td></tr>
+      </table>
+
+      <h3 style="margin-top:14px">Hiérarchie des mémoires (vitesse ↔ capacité)</h3>
+      <table>
+        <tr><th>Mémoire</th><th>Temps d'accès</th><th>Capacité typique</th></tr>
+        <tr><td>Registres</td><td>1 ns</td><td>Kio</td></tr>
+        <tr><td>Cache</td><td>2–3 ns</td><td>Mio</td></tr>
+        <tr><td>RAM</td><td>5–60 ns</td><td>Gio</td></tr>
+        <tr><td>Disque dur</td><td>3–20 ms</td><td>Tio</td></tr>
+        <tr><td>Disque optique</td><td>140 ms</td><td>4,6–100 Gio</td></tr>
+      </table>
+
+      <div class="formula">
+        Capacité mémoire max adressable = 2^(nb broches d'adresses) × (largeur bus données / 8) octets
+      </div>
+      <div class="tip">💡 <strong>Exercice type :</strong> 16 broches d'adresses + 32 broches données → 2¹⁶ × 4 octets = 256 Kio</div>
+    </div>
+
+    <div class="section">
+      <h3><span class="icon">🔗</span> IV. Les Bus</h3>
+      <ul>
+        <li><strong>Bus de données</strong> : bidirectionnel – échange les données (nombre de fils = capacité CPU)</li>
+        <li><strong>Bus d'adresses</strong> : unidirectionnel – sélectionne l'emplacement mémoire (détermine la capacité adressable)</li>
+        <li><strong>Bus de contrôle</strong> : bidirectionnel – synchronise les transferts</li>
+      </ul>
+      <div class="formula">Bande passante = largeur du bus × fréquence</div>
+    </div>
+
+    <div class="section">
+      <h3><span class="icon">🖥️</span> V. Périphériques E/S</h3>
+      <ul>
+        <li><strong>Entrée :</strong> clavier, souris, scanner, webcam, micro</li>
+        <li><strong>Sortie :</strong> écran, imprimante, haut-parleurs</li>
+        <li><strong>E/S :</strong> disques durs, clés USB, cartes réseau, écrans tactiles</li>
+      </ul>
+
+      <h3 style="margin-top:14px">L'écran – notions clés</h3>
+      <ul>
+        <li><strong>Pixel</strong> : point élémentaire d'une image (Picture Element)</li>
+        <li><strong>Définition</strong> : nb de pixels en largeur × hauteur (ex : 1920×1080)</li>
+        <li><strong>Résolution</strong> : densité de pixels par pouce (DPI/PPP). Écrans = 72 dpi, Imprimantes = 300 dpi</li>
+        <li><strong>Couleurs RVB</strong> : 24 bits = 16,8 millions de couleurs</li>
+      </ul>
+      <div class="formula">
+        Taille impression (cm) = (Définition ÷ Résolution) × 2,54
+      </div>
+
+      <h3 style="margin-top:14px">Le disque dur magnétique</h3>
+      <ul>
+        <li>Constitué de <strong>plateaux</strong> en rotation (5400, 7200, 10 000 tr/min)</li>
+        <li><strong>Cylindre</strong> = ensemble des pistes situées à la même position sur différents plateaux</li>
+        <li>Formatage : physique (usine) + logique (table d'allocation, zone amorçage, répertoire racine)</li>
+        <li>Interfaces : IDE/PATA (130 Mo/s), SCSI (640 Mo/s), SATA (187–750 Mo/s)</li>
+        <li><strong>SSD</strong> : mémoire flash, pas de pièces mobiles, 27 Mo/s à 3 Go/s</li>
+      </ul>
+      <div class="formula">
+        Capacité disque = nb cylindres × nb têtes × nb secteurs/piste × 512 octets/secteur
+      </div>
+    </div>
+
+    <div class="section">
+      <h3><span class="icon">🗃️</span> VI. Carte mère & Langage machine</h3>
+      <ul>
+        <li><strong>Carte mère</strong> = "système nerveux" du PC : interconnecte tous les composants</li>
+        <li><strong>Socket</strong> : accueille le processeur</li>
+        <li><strong>Chipset</strong> : gère les flux de données via le FSB (Front Side Bus)
+          <ul>
+            <li>Northbridge : CPU, RAM, port AGP</li>
+            <li>Southbridge : disques, ports lents</li>
+          </ul>
+        </li>
+        <li><strong>BIOS</strong> : mémoire ROM contenant les instructions de démarrage</li>
+      </ul>
+      <div class="highlight">🔑 Le langage machine = seul langage compris nativement par le processeur. Composé de 0 et de 1. Types d'instructions : transfert, arithmétique, logique, E/S, branchement.</div>
+    </div>
+  </div>
+
+  <!-- =================== CHAPITRE 2 =================== -->
+  <div class="chapter" id="chap2">
+    <div class="chapter-header ch2">🟢 CHAPITRE 2 — Représentation des Données</div>
+
+    <div class="section">
+      <h3 class="green"><span class="icon">🔢</span> 1. Bases de numération</h3>
+      <table>
+        <tr><th class="green">Base</th><th class="green">Chiffres</th><th class="green">Exemple</th></tr>
+        <tr><td>Binaire (2)</td><td>0, 1</td><td>(101)₂ = 1×2² + 0×2¹ + 1×2⁰ = 5</td></tr>
+        <tr><td>Octal (8)</td><td>0 à 7</td><td>(607)₈ = 6×64 + 0×8 + 7 = 391</td></tr>
+        <tr><td>Décimal (10)</td><td>0 à 9</td><td>Système courant</td></tr>
+        <tr><td>Hexadécimal (16)</td><td>0–9, A–F</td><td>(9A)₁₆ = 9×16 + 10 = 154</td></tr>
+      </table>
+
+      <h3 class="green" style="margin-top:14px">Conversions rapides</h3>
+      <div class="formula">
+        Décimal → Binaire : divisions successives par 2 (lire les restes de bas en haut)<br>
+        Binaire → Octal : groupes de 3 bits de droite à gauche<br>
+        Binaire → Hexa : groupes de 4 bits de droite à gauche
+      </div>
+      <div class="tip">💡 <strong>Astuce :</strong> Pour passer d'octal à hexa, passer par le binaire intermédiaire !</div>
+
+      <h3 class="green" style="margin-top:14px">Nombre de valeurs représentables</h3>
+      <div class="formula">n bits → 2ⁿ valeurs → entiers positifs de 0 à 2ⁿ – 1<br>
+      Exemple : 8 bits → 256 valeurs (0000 0000 à 1111 1111)</div>
+    </div>
+
+    <div class="section">
+      <h3 class="green"><span class="icon">➖</span> 2. Nombres signés – Complément à 2 (C2)</h3>
+      <p>Pour coder un nombre <strong>négatif</strong> en C2 :</p>
+      <ol style="padding-left:22px; margin-top:8px">
+        <li>Écrire la valeur absolue en binaire</li>
+        <li>Inverser tous les bits (0→1, 1→0)</li>
+        <li>Ajouter 1</li>
+      </ol>
+      <div class="formula">
+        Exemple : –23 sur 8 bits<br>
+        1. 23 = 0001 0111<br>
+        2. Inversion = 1110 1000<br>
+        3. +1 = 1110 1001 ✅
+      </div>
+      <div class="highlight">🔑 Avec n bits en C2 : représente les entiers de –2ⁿ⁻¹ à +2ⁿ⁻¹ – 1<br>
+      (8 bits : –128 à +127)</div>
+      <div class="tip">💡 Détecter un débordement : si deux nombres de même signe donnent un résultat de signe opposé → débordement !</div>
+    </div>
+
+    <div class="section">
+      <h3 class="green"><span class="icon">📐</span> 3. Nombres réels – Virgule flottante IEEE 754</h3>
+      <p>Format : <strong>x = ± M × 2ᴱ</strong></p>
+      <div class="formula">
+        Simple précision (32 bits) : 1 bit signe | 8 bits exposant | 23 bits mantisse<br>
+        Double précision (64 bits) : 1 bit signe | 11 bits exposant | 52 bits mantisse
+      </div>
+      <h3 class="green" style="margin-top:12px">Méthode de conversion (32 bits) :</h3>
+      <div class="formula">
+        <span class="step green">1</span> Convertir le nombre en binaire<br>
+        <span class="step green">2</span> Normaliser : écrire sous forme 1,xxx × 2ⁿ<br>
+        <span class="step green">3</span> Signe : 0 si positif, 1 si négatif<br>
+        <span class="step green">4</span> Exposant biaisé = n + 127 → sur 8 bits<br>
+        <span class="step green">5</span> Mantisse = les 23 bits après la virgule (arrondir si le 24ème bit = 1)
+      </div>
+      <div class="highlight">
+        Exemple : 8,625<br>
+        8 = 1000₂ | 0,625 → 0,101₂<br>
+        8,625 = 1000,101₂ = 1,000101 × 2³<br>
+        Signe = 0 | Exposant = 3+127 = 130 = 10000010 | Mantisse = 00010100…0<br>
+        → 0 | 10000010 | 00010100000000000000000
+      </div>
+      <div class="tip">⚠️ Cas spéciaux : exposant 00000000 = nombre dénormalisé | exposant 11111111 = NaN (Not a Number)</div>
+    </div>
+
+    <div class="section">
+      <h3 class="green"><span class="icon">🔣</span> 4. BCD et Code Gray</h3>
+      <ul>
+        <li><strong>BCD (Binary Coded Decimal)</strong> : chaque chiffre décimal codé sur 4 bits indépendamment
+          <div class="formula">4236 → 0100 0010 0011 0110</div>
+        </li>
+        <li><strong>Code Gray</strong> : un seul bit change à chaque incrément
+          <div class="formula">Binaire → Gray : XOR entre le binaire et lui-même décalé d'un bit à droite</div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3 class="green"><span class="icon">🔤</span> 5. Codage des caractères</h3>
+      <ul>
+        <li><strong>ASCII</strong> : 7 bits = 128 caractères (lettres, chiffres, symboles de base)</li>
+        <li><strong>ASCII étendu</strong> : 8 bits = 256 caractères (caractères accentués)</li>
+        <li><strong>Unicode</strong> : 16 bits = 65 536 caractères (arabe, chinois, etc.) – créé en 1991</li>
+        <li><strong>ISO-8859-1</strong> : latin-1, compatible ASCII + caractères européens</li>
+      </ul>
+      <div class="tip">💡 Les adresses IP (32 bits = 4 octets) s'écrivent en notation décimale pointée : 192.168.0.1 (chaque octet = 0 à 255)</div>
+    </div>
+  </div>
+
+  <!-- =================== EXAMEN =================== -->
+  <div class="chapter" id="examen">
+    <div class="chapter-header exam">🔴 ANNALE D'EXAMEN TERMINAL — Corrigé guidé</div>
+
+    <div class="section">
+      <h3><span class="icon">📝</span> PARTIE I – NUMÉRATION (12 points)</h3>
+      <h3 style="margin-top:10px">EXERCICE I – Changements de bases</h3>
+      <p><strong>a) Exprimer en binaire :</strong></p>
+      <div class="formula">
+        965₁₀ → Divisions par 2 : 965=482×2+1, 482=241×2+0, 241=120×2+1, 120=60×2+0, 60=30×2+0, 30=15×2+0, 15=7×2+1, 7=3×2+1, 3=1×2+1, 1=0×2+1<br>
+        → 965₁₀ = 1111000101₂<br><br>
+        607₈ → Chaque chiffre octal sur 3 bits : 6=110, 0=000, 7=111 → 110 000 111₂<br><br>
+        A8B₁₆ → Chaque chiffre hexa sur 4 bits : A=1010, 8=1000, B=1011 → 1010 1000 1011₂
+      </div>
+
+      <p style="margin-top:12px"><strong>b) Partie fractionnaire :</strong></p>
+      <div class="formula">
+        127,75₁₀ : Entier 127 = 1111111₂ | Fraction 0,75×2=1,5→a₋₁=1 | 0,5×2=1,0→a₋₂=1<br>
+        → 127,75₁₀ = 1111111,11₂
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>EXERCICE II – IEEE 754</h3>
+      <p><strong>a) –0,90625 en IEEE 754 :</strong></p>
+      <div class="formula">
+        0,90625 × 2 = 1,8125 → a₋₁ = 1<br>
+        0,8125 × 2 = 1,625 → a₋₂ = 1<br>
+        0,625 × 2 = 1,25 → a₋₃ = 1<br>
+        0,25 × 2 = 0,5 → a₋₄ = 0<br>
+        0,5 × 2 = 1,0 → a₋₅ = 1<br>
+        0,90625₁₀ = 0,11101₂ = 1,1101 × 2⁻¹<br>
+        Signe = 1 (négatif) | Exposant = –1 + 127 = 126 = 01111110₂<br>
+        Mantisse : 11010000000000000000000<br>
+        → 1 01111110 11010000000000000000000
+      </div>
+      <p style="margin-top:10px"><strong>b) 153,75 en IEEE 754 :</strong></p>
+      <div class="formula">
+        153 = 10011001₂ | 0,75 = 0,11₂<br>
+        153,75 = 10011001,11₂ = 1,001100111 × 2⁷<br>
+        Signe = 0 | Exposant = 7 + 127 = 134 = 10000110₂<br>
+        Mantisse : 00110011100000000000000<br>
+        → 0 10000110 00110011100000000000000
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>PARTIE II – ALGÈBRE DE BOOLE (8 points) – Coffre-fort</h3>
+      <p>Variables : A (directeur), B (adjoint), C et D (caissiers). S = ouverture.</p>
+      <div class="highlight">
+        <strong>Règles de déduction :</strong><br>
+        ✅ A seul peut ouvrir → A = 1
